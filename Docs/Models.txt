@@ -1,0 +1,16 @@
+GroupC_55 112638 triangles 24 materials 2792425 bytes
+Skyline_R34 120342 triangles 21 materials 2875424 bytes
+Vector_X 144828 triangles 15 materials 3153449 bytes
+Model_S 126782 triangles 21 materials 2987024 bytes
+F40 117302 triangles 21 materials 2827678 bytes
+Drift_Pickup 121194 triangles 23 materials 2880948 bytes
+RX7_FD 120958 triangles 22 materials 2899412 bytes
+
+OpenUSD (0, 26, 11) 30 validators
+Drift_Pickup.usdz issues 0
+F40.usdz issues 0
+GroupC_55.usdz issues 0
+Model_S.usdz issues 0
+RX7_FD.usdz issues 0
+Skyline_R34.usdz issues 0
+Vector_X.usdz issues 0

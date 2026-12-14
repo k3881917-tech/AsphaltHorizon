@@ -1,0 +1,27 @@
+Asphalt Horizon • Asset notices
+
+Vector X geometry
+Car Concept by Eric Chadwick (model and textures), © 2024 Darmstadt Graphics Group GmbH
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+Changes: geometry only. Removed wheels, axles and windscreen wipers. Baked transforms,
+changed coordinate frame, decimated four LOD meshes, converted to interleaved vertices.
+Replaced materials and wheels, added optional aerodynamic parts. Original texture artwork
+and Khronos/3D Commerce logo textures are not included. No endorsement is implied.
+
+Poly Haven • CC0 1.0 Universal • https://creativecommons.org/publicdomain/zero/1.0/
+Concrete Road Barrier — Amal Kumar, https://polyhaven.com/a/concrete_road_barrier
+Geometry decimated and converted to interleaved vertices. Materials replaced.
+Flower Scattered Asphalt — Dimitrios Savva, https://polyhaven.com/a/flower_scattered_asphalt
+1K JPEG diffuse, OpenGL normal and ARM maps. Shading adjusted in Racing.metal.
+Poly Haven license: https://polyhaven.com/license
+
+Atlas lettering rendered with DejaVu Sans and Noto Sans CJK. No font files included.
+Six cars and the Daikoku studio were modeled procedurally for this prototype,
+using the supplied photographs and concept renders as visual references.
+TokyoStart is a generated adaptation of the loading image provided by the user.
+The running scene and camera use Swift and Metal. Model names identify references.
+No affiliation with or endorsement by any manufacturer or game publisher is implied.
+Verify trademark, artwork and vehicle design rights before publishing.

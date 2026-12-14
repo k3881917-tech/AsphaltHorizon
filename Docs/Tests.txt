@@ -1,0 +1,63 @@
+✓ Metal vertex/matrix ABI
+Loop 7262.969 starts [0.0, 1729.8763, 2968.2466, 4591.5327, 6541.07]
+✓ main loop and grid
+✓ continuous seam
+2 s 26.706894 8144.223 1
+✓ below shift threshold
+dry/wet m/s 31.292578 22.062687 2
+✓ traction and automatic gears
+✓ three boost edges
+✓ nitro impulse and rise
+✓ drift and suspension
+✓ boost timeout and barrier
+✓ nitro decay
+✓ three-car profile migration preserves credits and tuning
+✓ EV single ratio and exhaust suppression
+✓ starting grid
+✓ AI and player advance
+✓ pause
+787B • 55 0 112638 triangles
+787B • 55 1 36454 triangles
+787B • 55 2 10066 triangles
+787B • 55 3 5146 triangles
+SKYLINE R34 0 120342 triangles
+SKYLINE R34 1 36526 triangles
+SKYLINE R34 2 10142 triangles
+SKYLINE R34 3 4622 triangles
+VECTOR X 0 144828 triangles
+VECTOR X 1 50269 triangles
+VECTOR X 2 12547 triangles
+VECTOR X 3 3932 triangles
+MODEL S • PLAID 0 126782 triangles
+MODEL S • PLAID 1 36718 triangles
+MODEL S • PLAID 2 10796 triangles
+MODEL S • PLAID 3 4402 triangles
+F40 • COMPETIZIONE 0 117302 triangles
+F40 • COMPETIZIONE 1 36654 triangles
+F40 • COMPETIZIONE 2 9886 triangles
+F40 • COMPETIZIONE 3 4502 triangles
+DRIFT PICKUP 0 121194 triangles
+DRIFT PICKUP 1 37090 triangles
+DRIFT PICKUP 2 10454 triangles
+DRIFT PICKUP 3 4898 triangles
+RX-7 • FD3S 0 120958 triangles
+RX-7 • FD3S 1 37190 triangles
+RX-7 • FD3S 2 10150 triangles
+RX-7 • FD3S 3 4642 triangles
+✓ seven cars, paired lamp UVs and cabin glass at four LODs
+✓ model resources
+✓ studio floor and finite geometry
+137 chunks 1177382 triangles
+✓ Metal frame ABI
+✓ camera and mirror projection
+✓ 60/120 Hz consistency
+✓ ramp takeoff
+✓ landing
+✓ Кольцо / gates, finish and award
+✓ Спринт / gates, finish and award
+✓ elimination timer
+✓ drift timeout
+✓ shockwave frame and camera FOV
+✓ photo mode disables boost optics
+Peak 286.7158 km/h; end SIMD2<Float>(-3.9, -140.88063) surge 0.014216253
+✓ full boost run and recovery
