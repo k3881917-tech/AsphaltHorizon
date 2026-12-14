@@ -16,7 +16,7 @@ permissions:
   contents: read
 jobs:
   iphone:
-    runs-on: ${{ inputs.runner || 'macos-26' }}
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
@@ -24,6 +24,7 @@ jobs:
           persist-credentials: false
       - run: bash Tools/ci.sh
       - uses: actions/upload-artifact@v7
+        if: always() && !cancelled() && hashFiles('build/AsphaltHorizon-unsigned.ipa') != ''
         with:
           path: build/AsphaltHorizon-unsigned.ipa
           if-no-files-found: error
