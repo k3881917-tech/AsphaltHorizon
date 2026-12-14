@@ -104,7 +104,7 @@ enum RenderError: LocalizedError {
                 throw RenderError.unavailable(file)
             }
             textures.append(
-                try loader.newTexture(
+                try await loader.newTexture(
                     URL: url,
                     options: [.SRGB: false, .generateMipmaps: true, .origin: MTKTextureLoader.Origin.topLeft]))
         }
