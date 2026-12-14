@@ -1,20 +1,30 @@
 name: Build iPhone IPA
-on: [push, workflow_dispatch]
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      runner:
+        type: choice
+        description: macOS version
+        options:
+          - macos-26
+          - macos-15
+        default: macos-26
 permissions:
   contents: read
 jobs:
   iphone:
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-26' }}
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - run: bash Tools/ci.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
-          name: Sideloadly-IPA
           path: build/AsphaltHorizon-unsigned.ipa
           if-no-files-found: error
           retention-days: 7
-          compression-level: 0
+          archive: false
